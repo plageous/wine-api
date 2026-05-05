@@ -1,12 +1,11 @@
-import { Router } from "express";
+import express from "express";
+import * as wineController from "../controllers/wine.controller.js"
 
-const router = Router();
+const router = express.Router();
 
-router.get("/", (req, res) => {
-    res.render("default", {
-        title: "MVC Starter App",
-        subtitle: "Express + EJS + Static Assets"
-    });
-});
+// GET all
+router.get("/wines", wineController.getAllWines);
+// GET by id
+router.get("/wines/:id", wineController.getWineById);
 
 export default router;
