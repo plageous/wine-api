@@ -11,5 +11,7 @@ router.get("/wines/:id", wineController.getWineById);
 router.post("/wines", wineController.createWine);
 // PUT wine
 router.put("/wines/:id", wineController.updateWine);
+// DELETE wine
+router.delete("/wines/:id", wineController.deleteWine);
 
 export default router;
