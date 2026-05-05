@@ -7,5 +7,7 @@ const router = express.Router();
 router.get("/wines", wineController.getAllWines);
 // GET by id
 router.get("/wines/:id", wineController.getWineById);
+// POST wine
+router.post("/wines", wineController.createWine);
 
 export default router;
