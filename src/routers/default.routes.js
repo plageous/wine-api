@@ -9,5 +9,7 @@ router.get("/wines", wineController.getAllWines);
 router.get("/wines/:id", wineController.getWineById);
 // POST wine
 router.post("/wines", wineController.createWine);
+// PUT wine
+router.put("/wines/:id", wineController.updateWine);
 
 export default router;
